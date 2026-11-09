@@ -1,0 +1,830 @@
+ 
+/*
+CSEI NETWORK - CSS INHALTSVERZEICHNIS
+
+01. Farben und Designvariablen
+02. Allgemeine Grundeinstellungen
+03. Schriftarten und Typografie
+04. Projektbranding und Hero
+05. Navigation
+06. Allgemeines Seitenlayout und Links
+
+07. What is a CSEI?
+08. About us
+    08.1 We ARE
+    08.2 Core Activities
+09. Network Value
+    09.1 Core Activities
+10. Our Members
+11. Resources
+    11.1 Projektkarten
+    11.2 Project Updates
+12. Join the Network
+13. Contact
+
+14. Footer
+15. Responsive Design
+16. Impressum und rechtliche Seiten
+
+*/
+
+
+/* 01. Farben und Designvariablen */
+
+:root {
+    --primary: #E29100;
+    --primary-dark: #B87500;
+
+    --heading: #17324D;
+    --text: #334155;
+
+    --background: #F8FAFC;
+    --background-blue: #EAF1F7;
+    --white: #FFFFFF;
+
+    --border: #D5DEE8;
+}
+
+
+/* 02. Allgemeine Grundeinstellungen */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background-color: var(--background);
+}
+
+
+/* 03. Schriftarten und Typografie */
+
+body {
+    font-family: 'Lato', sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: var(--text);
+}
+
+h1, h2, h3, h4 {
+    font-family: 'PT Serif', serif;
+    font-weight: 700;
+    color: var(--heading);
+}
+
+/* Hauptüberschriften */
+
+h2 {
+    font-size: clamp(28px, 3vw, 36px);
+    line-height: 1.2;
+    margin-top: 0;
+    margin-bottom: 24px;
+}
+
+/* Unterüberschriften */
+
+h3 {
+    font-size: 24px;
+    line-height: 1.3;
+    margin-top: 0;
+    margin-bottom: 16px;
+}
+
+/* Kleinere Unterüberschriften */
+
+h4 {
+    font-size: 20px;
+    line-height: 1.3;
+    margin-top: 0;
+    margin-bottom: 16px;
+}
+
+p {
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+nav,
+button {
+    font-family: 'Lato', sans-serif;
+    font-weight: 700;
+}
+
+
+/* 04. Projektbranding und Hero */
+
+/* Offizielles Projektlogo */
+
+.project-branding {
+    background-color: var(--white);
+    padding: 24px 0;
+}
+
+.project-logo {
+    display: block;
+    width: 100%;
+    max-width: 850px;
+    height: auto;
+}
+
+/* Hero */
+
+.hero {
+    background-color: var(--heading);
+    padding: 100px 24px;
+}
+
+.hero-content {
+    max-width: 1100px;
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 64px;
+    align-items: center;
+}
+
+.hero-text {
+    max-width: 620px;
+}
+
+.hero-label {
+    color: #F2B94B;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    line-height: 1.6;
+    margin-bottom: 24px;
+}
+
+.hero h1 {
+    color: var(--white);
+    font-size: clamp(48px, 5vw, 68px);
+    line-height: 1.1;
+    margin-top: 0;
+    margin-bottom: 24px;
+}
+
+.hero-subtitle {
+    color: var(--background-blue);
+    font-size: clamp(18px, 2vw, 22px);
+    line-height: 1.5;
+    max-width: 520px;
+    margin-bottom: 36px;
+}
+
+/* Hero-Bildbereich */
+
+.hero-visual {
+    width: 100%;
+    min-width: 0;
+}
+
+.hero-image-placeholder {
+    width: 100%;
+    aspect-ratio: 4 / 5;
+
+    background-color: #294762;
+    border: 1px dashed #7790A6;
+    border-radius: 4px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 24px;
+    text-align: center;
+}
+
+.hero-image-placeholder span {
+    color: #C5D4E1;
+    font-family: 'Lato', sans-serif;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+
+/* 05. Navigation */
+
+nav {
+    background-color: var(--white);
+    padding: 24px 3%;
+
+    display: flex;
+    gap: 20px 28px;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+
+    border-bottom: 1px solid #E2E8F0;
+}
+
+nav a {
+    color: var(--heading);
+    text-decoration: none;
+    font-size: 16px;
+    white-space: nowrap;
+}
+
+nav a:hover {
+    color: var(--primary);
+}
+
+
+/* 06. Allgemeines Seitenlayout und Links */
+
+main {
+    width: 100%;
+}
+
+.container {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+section {
+    padding: 80px 0;
+}
+
+
+.about-layout,
+.join-layout {
+    display: grid;
+    grid-template-columns:
+        minmax(0, 1.2fr)
+        minmax(0, 0.8fr);
+    gap: 60px;
+    align-items: start;
+}
+
+/* What is a CSEI? Guide-Box */
+
+.about-layout {
+    grid-template-columns:
+        minmax(0, 1fr)
+        minmax(0, 1fr);
+    gap: 48px;
+}
+
+
+/* Buttons */
+
+.action-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+
+    padding: 14px 24px;
+    border-radius: 4px;
+
+    font-family: 'Lato', sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+    text-decoration: none;
+
+    transition:
+        background-color 0.2s,
+        color 0.2s;
+}
+
+/* Primärer Button */
+
+.action-button-primary {
+    background-color: var(--primary);
+    color: var(--white);
+}
+
+.action-button-primary:hover {
+    background-color: var(--primary-dark);
+}
+
+/* Sekundärer Button */
+
+.action-button-secondary {
+    background-color: transparent;
+    color: var(--heading);
+    border: 1px solid var(--primary);
+}
+
+.action-button-secondary:hover {
+    background-color: var(--primary);
+    color: var(--white);
+}
+
+/* Textlinks */
+
+.action-link {
+    color: var(--heading);
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+.action-link:hover {
+    color: var(--primary-dark);
+}
+
+/* Tastaturfokussierung */
+
+a:focus-visible {
+    outline: 3px solid var(--primary);
+    outline-offset: 4px;
+}
+
+
+/* 07. What is a CSEI? */
+
+.about-section {
+    background-color: var(--white);
+}
+
+/* Download-Karte */
+
+.download-card {
+    background-color: var(--background-blue);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 32px;
+}
+
+.download-card h3 {
+    margin-top: 0;
+}
+
+
+
+
+/* 08. About us */
+
+.network-section {
+    background-color: var(--background-blue);
+}
+
+/* Introduction: Text und Bild nebeneinander */
+
+.network-intro {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 48px;
+    align-items: stretch;
+    margin-bottom: 48px;
+}
+
+.network-text {
+    min-width: 0;
+}
+
+/* We ARE */
+
+.network-identity {
+    margin-top: 36px;
+    margin-bottom: 0;
+}
+
+.network-identity h3 {
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.network-identity-list {
+    padding-left: 24px;
+    margin: 0;
+}
+
+.network-identity-list li {
+    margin-bottom: 14px;
+    padding-left: 4px;
+}
+
+.network-identity-list li:last-child {
+    margin-bottom: 0;
+}
+
+
+/* Bildbereich */
+
+.network-visual {
+    position: relative;
+    background-color: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    overflow: hidden;
+    min-height: 500px;
+}
+
+.network-visual img {
+    position: absolute;
+    inset: 0;
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+
+/* Core Activities */
+
+.activities-content {
+    border-top: 1px solid var(--border);
+    padding-top: 32px;
+}
+
+.activities-heading {
+    font-size: 22px;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.activities-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.activity-card {
+    background-color: var(--background-blue);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 20px;
+}
+
+.activity-card h4 {
+    font-size: 18px;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.activity-card p {
+    font-size: 15px;
+    margin-bottom: 0;
+}
+
+
+
+
+
+
+/* 09. Network Value */
+
+.value-section {
+    background-color: var(--white);
+}
+
+
+.value-intro {
+    font-size: 20px;
+    line-height: 1.5;
+    max-width: 750px;
+    margin-bottom: 36px;
+}
+
+/* Aufzählung mit größeren Abständen */
+
+.value-list {
+    padding-left: 24px;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+.value-list li {
+    margin-bottom: 16px;
+    padding-left: 4px;
+}
+
+.value-list li:last-child {
+    margin-bottom: 0;
+}
+
+
+
+
+
+
+/* 10. Our Members */
+
+.members-section {
+    background-color: var(--background-blue);
+}
+
+/* Mitgliederkarte */
+
+.members-grid {
+    display: grid;
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.member-card {
+    background-color: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 24px;
+}
+
+.member-card h3 {
+    font-family: 'Lato', sans-serif;
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 1.4;
+    color: var(--heading);
+    margin: 0 0 8px;
+}
+
+.member-card p {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--primary-dark);
+    margin: 0;
+}
+
+/* Netzwerk-Karte */
+
+.members-map {
+    max-width: 850px;
+    margin: 0 auto 48px;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.members-map img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+
+/* 11. Resources */
+
+.resources-section {
+    background-color: var(--white);
+}
+
+.resources-intro {
+    margin-bottom: 40px;
+}
+
+
+/* 11.1 Projektkarten */
+
+.project-card {
+    background-color: var(--background-blue);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+
+    padding: 32px;
+    margin-bottom: 24px;
+}
+
+.project-layout {
+    display: grid;
+    grid-template-columns:
+        minmax(0, 1.2fr)
+        minmax(0, 0.8fr);
+    gap: 48px;
+    align-items: center;
+}
+
+.project-text h3 {
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.project-text p {
+    margin-bottom: 20px;
+}
+
+.project-visual {
+    background-color: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    min-height: 250px;
+    padding: 24px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.project-visual p {
+    margin-bottom: 0;
+}
+
+
+/* 11.2 Project Updates */
+
+.resource-group {
+    border-top: 1px solid var(--border);
+    padding-top: 32px;
+    margin-top: 40px;
+}
+
+.resource-group h3 {
+    margin-top: 0;
+}
+
+.resource-group p {
+    margin-bottom: 14px;
+}
+
+
+/* 12. Join the Network */
+
+.join-section {
+    background-color: var(--background-blue);
+}
+
+.mou-card {
+    background-color: var(--white);
+}
+
+.join-contact-text {
+    margin-top: 32px;
+    margin-bottom: 0;
+}
+
+
+/* 13. Contact */
+
+.contact-section {
+    background-color: var(--white);
+}
+
+
+/* 14. Footer */
+
+.site-footer {
+    background-color: var(--heading);
+    color: var(--white);
+    padding: 40px 0;
+}
+
+.site-footer a {
+    color: var(--white);
+    text-decoration: underline;
+}
+
+
+/* 15. Responsive Design */
+
+/* Tablets und kleinere Bildschirme */
+
+@media (max-width: 900px) {
+
+    .hero {
+        padding: 72px 24px;
+    }
+
+    .hero-content {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .hero-text {
+        max-width: 100%;
+    }
+
+    .hero-image-placeholder {
+        aspect-ratio: 16 / 9;
+    }
+
+    .project-branding {
+        padding: 20px 0;
+    }
+
+    .project-logo {
+        max-width: 100%;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 16px 24px;
+        padding: 18px 20px;
+    }
+
+    nav a {
+        font-size: 15px;
+    }
+
+    section {
+        padding: 60px 0;
+    }
+
+    .network-intro {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    margin-bottom: 40px;
+    }
+
+    .network-visual {
+        height: 320px;
+        min-height: 0;
+    }
+
+    .network-identity {
+        margin-top: 28px;
+        margin-bottom: 0;
+    }
+
+    .about-layout,
+    .join-layout,
+    .project-layout {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .download-card,
+    .project-card {
+        padding: 24px;
+    }
+
+    .project-visual {
+        min-height: 200px;
+    }
+
+    .activities-grid,
+    .members-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .activities-content {
+        padding-top: 36px;
+    }
+
+}
+
+/* Smartphones */
+
+@media (max-width: 480px) {
+
+    .hero {
+        padding: 60px 20px;
+    }
+
+    .hero h1 {
+        font-size: 44px;
+    }
+
+    .hero-label {
+        font-size: 11px;
+        letter-spacing: 1.5px;
+    }
+
+    .project-card {
+        padding: 20px;
+    }
+
+}
+
+/* Reduzierte Bewegung */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+}
+
+
+/* 16. Impressum und rechtliche Seiten */
+
+.legal-page {
+    background-color: var(--white);
+    padding: 80px 0;
+    min-height: 70vh;
+}
+
+.legal-page .container {
+    max-width: 1100px;
+}
+
+.legal-content {
+    max-width: 800px;
+}
+
+.legal-page h1 {
+    font-size: clamp(36px, 5vw, 48px);
+    margin-top: 32px;
+    margin-bottom: 40px;
+}
+
+.legal-page h2 {
+    font-size: 24px;
+    margin-top: 32px;
+    margin-bottom: 16px;
+}
+
+.legal-page a {
+    color: var(--primary-dark);
+}
