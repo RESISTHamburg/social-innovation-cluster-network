@@ -560,11 +560,8 @@ a:focus-visible {
 
 .project-layout {
     display: grid;
-    grid-template-columns:
-        minmax(0, 1.2fr)
-        minmax(0, 0.8fr);
-    gap: 48px;
-    align-items: center;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
 }
 
 .project-text h3 {
@@ -604,8 +601,8 @@ a:focus-visible {
 /* Abstand zwischen Website-Link und LinkedIn-Hinweis */
 
 .project-updates-text {
-    margin-top: 32px;
-    margin-bottom: 12px;
+    margin-top: 24px;
+    margin-bottom: 8px;
 }
 
 
@@ -619,6 +616,7 @@ a:focus-visible {
 
 .mou-card {
     background-color: var(--white);
+    margin-top: 32px;
 }
 
 .join-contact-text {
