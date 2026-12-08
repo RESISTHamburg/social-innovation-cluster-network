@@ -33,7 +33,7 @@ CSEI NETWORK - CSS INHALTSVERZEICHNIS
 
 :root {
     --primary: #E29100;
-    --primary-dark: #B87500;
+    --primary-dark: #925b00;
 
     --heading: #17324D;
     --text: #334155;
@@ -225,11 +225,13 @@ nav a {
     color: var(--heading);
     text-decoration: none;
     font-size: 16px;
-    white-space: nowrap;
+    white-space: normal;
+    overflow-wrap: anywhere;
 }
 
 nav a:hover {
-    color: var(--primary);
+    color: var(--heading);
+    text-decoration: underline;
 }
 
 
@@ -292,11 +294,12 @@ section {
 
 .action-button-primary {
     background-color: var(--primary);
-    color: var(--white);
+    color: var(--heading);
 }
 
 .action-button-primary:hover {
-    background-color: var(--primary-dark);
+    background-color: var(--heading);
+    color: var(--white);
 }
 
 /* Sekundärer Button */
@@ -304,12 +307,12 @@ section {
 .action-button-secondary {
     background-color: transparent;
     color: var(--heading);
-    border: 1px solid var(--primary);
+    border: 1px solid var(--heading);
 }
 
 .action-button-secondary:hover {
     background-color: var(--primary);
-    color: var(--white);
+    color: var(--heading);
 }
 
 /* Textlinks */
@@ -322,16 +325,25 @@ section {
 }
 
 .action-link:hover {
-    color: var(--primary-dark);
+    color: var(--heading);
+    text-decoration-thickness: 2px;
 }
 
 /* Tastaturfokussierung */
 
 a:focus-visible {
-    outline: 3px solid var(--primary);
-    outline-offset: 4px;
+    outline: 3px solid var(--heading);
+    outline-offset: 3px;
+    box-shadow: 0 0 0 3px var(--white);
 }
 
+.hero a:focus-visible,
+.legal-header a:focus-visible,
+.site-footer a:focus-visible {
+    outline: 3px solid var(--white);
+    outline-offset: 4px;
+    box-shadow: none;
+}
 
 /* 07. What is a CSEI? */
 
@@ -678,7 +690,8 @@ a:focus-visible {
     font-size: 17px;
     text-decoration: none;
     margin: 0;
-    white-space: nowrap;
+    white-space: normal;
+    overflow-wrap: anywhere;
 }
 
 .footer-links a:hover {
@@ -693,10 +706,6 @@ a:focus-visible {
 }
 
 
-.footer-links a:focus-visible {
-    outline: 3px solid #F2B94B;
-    outline-offset: 4px;
-}
 
 
 .footer-home {
@@ -862,7 +871,8 @@ a:focus-visible {
 }
 
 .legal-page a {
-    color: var(--primary-dark);
+    color: var(--heading);
+    overflow-wrap: anywhere;
 }
 
 
