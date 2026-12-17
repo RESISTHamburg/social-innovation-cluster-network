@@ -1,6 +1,6 @@
  
 /*
-CSEI NETWORK - CSS INHALTSVERZEICHNIS
+SOCIAL INNOVATION CLUSTER NETWORK - CSS INHALTSVERZEICHNIS
 
 01. Farben und Designvariablen
 02. Allgemeine Grundeinstellungen
@@ -25,7 +25,7 @@ CSEI NETWORK - CSS INHALTSVERZEICHNIS
 14. Footer
 15. Responsive Design
 16. Impressum und rechtliche Seiten
-
+17. Legal Pages – Header 
 */
 
 
@@ -63,6 +63,52 @@ body {
 
 
 /* 03. Schriftarten und Typografie */
+
+/* Local Fonts – Lato */
+
+@font-face {
+    font-family: 'Lato';
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url('Assets/Fonts/lato-v25-latin_latin-ext-regular.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'Lato';
+    font-style: italic;
+    font-weight: 400;
+    font-display: swap;
+    src: url('Assets/Fonts/lato-v25-latin_latin-ext-italic.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'Lato';
+    font-style: normal;
+    font-weight: 700;
+    font-display: swap;
+    src: url('Assets/Fonts/lato-v25-latin_latin-ext-700.woff2') format('woff2');
+}
+
+
+/* Local Fonts – PT Serif */
+
+@font-face {
+    font-family: 'PT Serif';
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url('Assets/Fonts/pt-serif-v19-latin_latin-ext-regular.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'PT Serif';
+    font-style: normal;
+    font-weight: 700;
+    font-display: swap;
+    src: url('Assets/Fonts/pt-serif-v19-latin_latin-ext-700.woff2') format('woff2');
+}
+
 
 body {
     font-family: 'Lato', sans-serif;
