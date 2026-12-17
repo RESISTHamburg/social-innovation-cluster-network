@@ -302,6 +302,11 @@ section {
     color: var(--white);
 }
 
+.hero .action-button-primary:hover {
+    background-color: var(--white);
+    color: var(--heading);
+}
+
 /* Sekundärer Button */
 
 .action-button-secondary {
